@@ -12,7 +12,7 @@
 * **Track:** AI & Web3 (Powered by Celina) & Cloud (Powered by PrimeCloud)
 * **Team Members:**
   * Bethwel ([@bethwel3001](https://github.com/bethwel3001))
-  * *(Open for team members / contributors)*
+  * Joyce ([@arianajojotech](https://github.com/arianajojotech))
 
 ---
 
